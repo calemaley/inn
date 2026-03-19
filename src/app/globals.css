@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html,body{width:100%;height:100%;font-family:'Inter',sans-serif;}
+p{text-align:left;word-spacing:normal;letter-spacing:normal;}
+.sb{position:absolute;left:0;top:0;width:242px;height:100%;background:#e4edff;z-index:10;}
+.sbl{position:absolute;left:48px;top:69px;font-size:16px;font-weight:300;color:#000;cursor:pointer;}
+.sbl:hover{color:#0059ff;}
+.sbn{position:absolute;left:48px;top:167px;display:flex;flex-direction:column;}
+.ni{font-size:16px;font-weight:300;color:#3f3f3f;margin-bottom:34px;cursor:pointer;transition:color .15s;text-decoration:none;display:block;}
+.ni:hover,.ni.on{color:#0059ff;}
+.ni.on{font-weight:400;}
+.sbc{position:absolute;left:48px;bottom:69px;font-size:16px;font-weight:300;color:#3f3f3f;cursor:pointer;}
+.sbc:hover{color:#0059ff;}
+.tn{position:absolute;right:48px;top:0;height:107px;display:flex;align-items:center;gap:24px;z-index:100;background:#fff;}
+.tb{font-size:16px;font-weight:400;color:#878787;background:none;border:none;cursor:pointer;font-family:inherit;white-space:nowrap;transition:color .15s;padding:0;}
+.tb:hover,.tb.on{color:#0059ff;}
